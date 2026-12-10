@@ -4,8 +4,8 @@ lockfile = false
 [tools]
 python = "3.15.3"
 uv = "0.13"
-awscli = "2.43.4"
-aws-sam-cli = "1.174.1"
+awscli = "2.43.7"
+aws-sam-cli = "1.175.0"
 
 [env]
 AWS_REGION = "eu-west-1"
